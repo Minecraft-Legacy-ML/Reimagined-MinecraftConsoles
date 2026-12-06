@@ -1,5 +1,5 @@
-# MinecraftConsoles
-[!Website](https://thepikachun.github.io/Reimagined-MinecraftConsoles/)
+# Welcome to Reimagined MinecraftConsoles!
+[Website](https://thepikachun.github.io/Reimagined-MinecraftConsoles/)
 
 [![Discord](https://img.shields.io/badge/Discord-Join%20Server-5865F2?logo=discord&logoColor=white)](https://discord.gg/jrum7HhegA)
 
