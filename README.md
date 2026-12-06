@@ -1,5 +1,5 @@
 # Welcome to Reimagined MinecraftConsoles!
-[Website](https://thepikachun.github.io/Reimagined-MinecraftConsoles/)
+[Website](https://minecraft-legacy-ml.github.io/Reimagined-MinecraftConsoles/)
 
 [![Discord](https://img.shields.io/badge/Discord-Join%20Server-5865F2?logo=discord&logoColor=white)](https://discord.gg/jrum7HhegA)
 
@@ -10,7 +10,7 @@
 This project contains the source code of Minecraft Legacy Console Edition v1.6.0560.0 (TU19) from https://archive.org/details/minecraft-legacy-console-edition-source-code, with some fixes and improvements applied.
 
 ## Download
-Windows users can download our [Nightly Build](https://github.com/ThePikachuN/MinecraftLCE-updated/releases/tag/nightly)! Simply download the `.zip` file and extract it to a folder where you'd like to keep the game. You can set your username in `username.txt` (you'll have to make this file) and add servers to connect to in `servers.txt` (unofficial mirrors point
+Windows users can download our [Nightly Build](https://github.com/Minecraft-Legacy-ML/Reimagined-MinecraftConsoles/releases/tag/nightly)! Simply download the `.zip` file and extract it to a folder where you'd like to keep the game. You can set your username in `username.txt` (you'll have to make this file) and add servers to connect to in `servers.txt` (unofficial mirrors point
 to smartcmd/MinecraftConsoles for the nightly but i uploaded my own release for the release tag! the tag is also named "nightly" btw)
 
 ## Platform Support
