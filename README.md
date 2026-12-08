@@ -1,5 +1,6 @@
 # Welcome to Reimagined MinecraftConsoles!
 [Website](https://minecraft-legacy-ml.github.io/Reimagined-MinecraftConsoles/)
+[Older repository](https://github.com/ThePikachuN/Minecraft-LCE-for-Windows)
 
 [![Discord](https://img.shields.io/badge/Discord-Join%20Server-5865F2?logo=discord&logoColor=white)](https://discord.gg/jrum7HhegA)
 
